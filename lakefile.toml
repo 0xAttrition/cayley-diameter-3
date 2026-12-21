@@ -1,0 +1,16 @@
+name = "cayley-diameter-3"
+version = "0.1.0"
+defaultTargets = ["Main"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Main"
+roots = ["Main"]
+
+[[lean_lib]]
+name = "Graphs"
+roots = ["DDCore", "Cay_12_3_684", "Cay_15_3_1176", "Cay_16_3_1458", "Cay_17_3_1650", "Cay_18_3_1911"]
